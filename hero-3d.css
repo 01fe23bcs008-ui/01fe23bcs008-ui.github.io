@@ -44,3 +44,37 @@
 @keyframes scanDown{0%,100%{top:0;opacity:.25}50%{top:100%;opacity:1}}
 @media(max-width:900px){.hero-neural-sphere{width:62%;top:8%}.hero-monogram-core{width:48%;top:29%}}
 @media(max-width:600px){.hero-neural-sphere{width:70%;top:8%}.hero-monogram-core{width:54%;top:30%;min-width:160px;gap:10px}.monogram-vr{font-size:76px}.monogram-subtitle{font-size:6px}.monogram-kicker{font-size:7px}}
+
+/* MOBILE FULL SCREEN FIX */
+@media (max-width: 650px) {
+  .hero.section#home {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100svh;
+    padding-left: 24px;
+    padding-right: 24px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .hero.section#home .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hero.section#home .hero-visual {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: min(92vw, 420px);
+    height: min(92vw, 420px);
+    max-width: 100%;
+    margin: 25px auto 0;
+    transform: none;
+    opacity: 1;
+    flex-shrink: 0;
+  }
+}
